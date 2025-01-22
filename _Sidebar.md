@@ -6,4 +6,4 @@
 
 [![Certified OGC Compliant Logo](https://portal.ogc.org/public_ogc/compliance/badge.php?s=wps/2.0%202.0.2&r=1&n=1)](http://www.ogc.org/resource/products/details/?pid=1767)
 
-Valid Until: 2025-02-19
+Valid Until: 2026-02-19
