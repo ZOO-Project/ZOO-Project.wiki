@@ -10,7 +10,7 @@ _Idea(s):_
 
 Duration - 150 hrs
 
-The ZOO-Project-DRU is a server implementation of the OGC API - Processes - Part 1: Core Standard and the OGC API - Processes - Part 2: Deploy, Replace, Undeploy draft specification. To enable the execution of processes resulting from deploying an Earth Observation Application Package encoded in CWL, the ZOO-Project-DRU relies on CWL runners. There are more and more CWL runners. Some are hosted on the [EOEPCA](https://github.com/EOEPCA) repositories for official distribution in the [EOEPCA/EOEPCA+](https://www.eoepca.org) projects; some are on the other organizations. As the project progresses, the code from the different runners may contain generic parts that are repeated in the other runners. The goal of the project is to gather the existing runners under the same organization: the [ZOO-Project](https://github.com/ZOO-Project) and organize the repositories, for being able to have a single entry point for all the runners. The Python code should be updated in such a way that it eases the creation of new runners.
+The ZOO-Project-DRU is a server implementation of the OGC API - Processes - Part 1: Core Standard and the OGC API - Processes - Part 2: Deploy, Replace, Undeploy draft specification. To enable the execution of processes resulting from deploying an Earth Observation Application Package encoded in CWL, the ZOO-Project-DRU relies on CWL runners. There are more and more CWL runners. Some are hosted on the [EOEPCA](https://github.com/EOEPCA) repositories for official distribution in the [EOEPCA/EOEPCA+](https://www.eoepca.org) projects; some are on the other organizations. As the project progresses, the code from the different runners may contain generic parts that are repeated in the other runners. The goal of the project is to gather the existing runners under the same organization: the [ZOO-Project](https://github.com/ZOO-Project) and organize the repositories, for being able to have a single entry point for all the runners. The Python code should be updated in such a way that it eases the creation of new runners. The same applies to the service templates that are disseminated from different sources.
 
 **Mentor**: [[Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/), [Rajat Shinde](https://www.osgeo.org/member/shinde/), 
 
@@ -38,6 +38,6 @@ List of existing runners:
   - https://github.com/EOEPCA/zoo-argowf-runner
   - https://github.com/EOEPCA/zoo-calrissian-runner
 
-The Contributors are encouraged to reach out to[Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/) and[  Rajat Shinde](https://www.osgeo.org/member/shinde/) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list - soc(AT)lists(DOT)osgeo(DOT)org or the [ZOO Project Slack channel](http://zoo-project.slack.com).
+The Contributors are encouraged to reach out to[Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/) and[  Rajat Shinde](https://www.osgeo.org/member/shinde/) for any queries regarding the test mentioned above. The queries can also be posted to OSGeo SOC mailing list - soc(AT)lists(DOT)osgeo(DOT)org or the [ZOO Project Slack channel](http://zoo-project.slack.com).
 
-_**Apart from this, the best idea is YOUR IDEA. Please feel free to propose your own idea and discuss it with us.**_
+_**Apart from this, the best idea is YOUR IDEA. Please feel free to propose your idea and talk about it with us.**_
