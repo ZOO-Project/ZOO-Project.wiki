@@ -41,8 +41,8 @@ List of existing runners:
 List of existing templates:
 
   - https://github.com/EOEPCA/eoepca-proc-service-template-wes
-  - https://github.com/EOEPCA/eoepca-proc-service-template
   - https://github.com/gfenoy/zoo-argo-wf-proc-service-template
+  - https://github.com/EOEPCA/eoepca-proc-service-template
   - https://github.com/eoap/zoo-service-template
 
 The Contributors are encouraged to reach out to[Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/) and[  Rajat Shinde](https://www.osgeo.org/member/shinde/) for any queries regarding the test mentioned above. The queries can also be posted to OSGeo SOC mailing list - soc(AT)lists(DOT)osgeo(DOT)org or the [ZOO Project Slack channel](http://zoo-project.slack.com).
