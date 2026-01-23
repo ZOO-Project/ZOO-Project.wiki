@@ -4,6 +4,8 @@ This new ZOO-Project release contains new features and fixes, listed below.
 
 This release, specifically the Docker image for the ZOO-Project-DRU Helm chart version 0.9.1, includes a [set of Python packages](https://pypi.org/org/ZOO-Project/) available on pypi.org. They were part of last year's Google Summer of Code [contributions](https://github.com/ZOO-Project/zoo-cwl-runners/wiki/Final-Report). The zoo-runner-common and zoo-template-common Python Packages are now up to date, tested, and integrated into the available runners and templates.
 
+The work was funded by the [EOEPCA+ project](https://eoepca.org/).
+
 ### New Features and Fixes
 
   * Add support for the /jobs/{jobId}/results/{outputId} endpoint
