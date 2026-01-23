@@ -4,6 +4,8 @@ This new ZOO-Project release contains new features and fixes, listed below.
 
 This release, specifically the Docker image for the [ZOO-Project-DRU Helm chart version 0.9.1](https://artifacthub.io/packages/helm/zoo-project/zoo-project-dru), includes a [set of Python packages](https://pypi.org/org/ZOO-Project/) available on pypi.org. They were part of last year's Google Summer of Code [contributions](https://github.com/ZOO-Project/zoo-cwl-runners/wiki/Final-Report). The zoo-runner-common and zoo-template-common Python Packages are now up to date, tested, and integrated into the available runners and templates.
 
+With this release, we introduce the `skaffold.yaml` configuration file, which can be used to easily deploy the ZOO-Project-DRU Helm chart with Calrissian, Argo-Workflows, or WES support on your Kubernetes cluster. A full-featured version of the configuration file is also available on the charts repository, which has a higher release rate.
+
 The work was funded by the [EOEPCA+ project](https://eoepca.org/).
 
 ### New Features and Fixes
