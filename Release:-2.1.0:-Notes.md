@@ -6,6 +6,8 @@ This release, specifically the Docker image for the [ZOO-Project-DRU Helm chart 
 
 With this release, we introduce the [`skaffold.yaml` configuration file](https://zoo-project.github.io/docs/kernel/dru.html#build-and-install-with-skaffold), which can be used to easily deploy the ZOO-Project-DRU Helm chart with Calrissian, Argo-Workflows, or WES support on your Kubernetes cluster. A full-featured version of the configuration file is also available on the charts repository, which has a higher release rate.
 
+The [EOAP](https://github.com/eoap) - [CWL Custom Types](https://github.com/eoap/schemas) are supported, and a new client, [nuxt-client](https://github.com/ZOO-Project/nuxt-client), was created.
+
 The work was funded by the [EOEPCA+ project](https://eoepca.org/).
 
 ### New Features and Fixes
