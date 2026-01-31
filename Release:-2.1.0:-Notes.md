@@ -1,17 +1,21 @@
 ## ZOO-Project 2.1.0 release notes
 
-This new ZOO-Project release contains new features and fixes, listed below.
+This new release contains new features and fixes, listed below.
 
-This release, specifically the Docker image for the [ZOO-Project-DRU Helm chart version 0.9.1](https://artifacthub.io/packages/helm/zoo-project/zoo-project-dru), includes a [set of Python packages](https://pypi.org/org/ZOO-Project/) available on pypi.org. They were part of last year's Google Summer of Code [contributions](https://github.com/ZOO-Project/zoo-cwl-runners/wiki/Final-Report). The zoo-runner-common and zoo-template-common Python Packages are now up to date, tested, and integrated into the available runners and templates.
+This release, specifically the Docker image for the [ZOO-Project-DRU Helm chart version 0.9.2](https://artifacthub.io/packages/helm/zoo-project/zoo-project-dru), includes a [set of Python packages](https://pypi.org/org/ZOO-Project/) available on pypi.org. They were part of last year's Google Summer of Code [contributions](https://github.com/ZOO-Project/zoo-cwl-runners/wiki/Final-Report). The zoo-runner-common and zoo-template-common Python Packages are now up to date, tested, and integrated into the available runners and templates.
 
 With this release, we introduce the [`skaffold.yaml` configuration file](https://zoo-project.github.io/docs/kernel/dru.html#build-and-install-with-skaffold), which can be used to easily deploy the ZOO-Project-DRU Helm chart with Calrissian, Argo-Workflows, or WES support on your Kubernetes cluster. A full-featured version of the configuration file is also available on the charts repository, which has a higher release rate.
 
-The [EOAP](https://github.com/eoap) - [CWL Custom Types](https://github.com/eoap/schemas) are supported, and a new client, [nuxt-client](https://github.com/ZOO-Project/nuxt-client), was created.
+The [EOAP](https://github.com/eoap) - [CWL Custom Types](https://github.com/eoap/schemas) are supported by taking advantage of the [cwl2ogc Python package](https://eoap.github.io/cwl2ogc/) to convert CWL workflows metadata into compliant OGC API - Processes - Part 1: Core Process Description. Also, the previous cwlwrap Python package was replaced by [eoap-cwlwrap](https://eoepca.github.io/eoap-cwlwrap/). Kudos to the EOAP contributors for providing such a great set of Python modules! 
+
+A new dynamic client application, the [nuxt-client](https://github.com/ZOO-Project/nuxt-client), is associated with this release.
 
 The work was funded by the [EOEPCA+ project](https://eoepca.org/).
 
 ### New Features and Fixes
 
+  * Update the release procedure introducting the "draft a release" from GitHub
+  and the CITATION.cff file 
   * Add support for the /jobs/{jobId}/results/{outputId} endpoint
   * Force update of the libsodium23 on ubuntu to fix CVE-2025-69277
   * Fix urllib version 2.6.3 to fix CVE-2026-21441, CVE-2025-66418, 
