@@ -8,7 +8,7 @@ _Idea(s):_
 
 1. ### Replace autotools with CMake 
 
-Duration - 12 Weeks
+Duration - 22 Weeks
 
 The ZOO-Project has been using autotools for years, and it would benefit to support the CMake build system to handle multiple build platforms (cf. https://github.com/ZOO-Project/ZOO-Project/issues/105). Initially, the ZOO-Project ran on Windows, but as we moved to the cloud, the developer had no interest in maintaining Windows support. In consequence, the code was changed and cannot be built on Windows anymore. In addition, the Makefile.vc used to build the Windows version was not maintained over the years. 
 
@@ -32,7 +32,7 @@ The ZOO-Project has been using autotools for years, and it would benefit to supp
 
 2. ### ZOO-Services dedicated to leveraging geopose from CesiumJS
 
-Duration - 12 Weeks
+Duration - 22 Weeks
 
 The geopose standard enables us to describe an object's position and orientation in a standardized way for 3D visualization. CesiumJS can be used to preview 3D geospatial results directly in the UI. Creating a ZOO-Services that would generate a UI from which users can load geopose to view the defined scene.  
 
